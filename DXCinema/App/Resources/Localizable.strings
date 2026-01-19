@@ -1,0 +1,70 @@
+/* 
+  Localizable.strings
+  royalgalaxy
+
+  Created by Yasir N.Ramaya on 5/13/20.
+  Copyright © 2020 xband. All rights reserved.
+*/
+
+"Home" = "الرئيسية";
+"There is a problem" = "هناك مشكلة";
+"Movies" = "افلام";
+"Series" = "مسلسلات";
+"Filter" = "الفرز";
+"Done" = "تم";
+"Cancel" = "الغاء";
+"Sort" = "الترتيب";
+"Genre" = "الانواع";
+"Countries" = "البلدان";
+"Productions" = "الاستوديوهات";
+"Writers" = "الكتاب";
+"Actors" = "ممثلين";
+"Directors" = "مخرجين";
+"Ascending" = "تصاعدي";
+"Descending" = "تنازلي";
+"imdb" = "تقييم";
+"views" = "المشاهدات";
+"added" = "الاضافة";
+"year" = "السنة";
+"More" = "المزيد";
+"Feedback" = "رأيك";
+"Downloads" = "التنزيلات";
+"Favorite" = "المفضل";
+"Histroy" = "السجل";
+"Downloaded" = "تم التحميل";
+"Downloading" = "جاري التحميل";
+"Notifications" = "الاشعارات";
+"Categories" = "التصنيفات";
+"Search for movie or serise" = "ابحث على افلام و مسلسلات";
+"No result for " = "لا توجد نتائج ل";
+"Make sure that all words are spelled correctly" = "تأكد من كتابة الكلمات بشكل صحيح";
+"Try different keywords" = "جرب كلمات مختلفة";
+"Try more general keywords" = "جرب كلمات متعارف عليها اكثر";
+"Try fewer keywords" = "حاول استخدام كلمات رئيسية أقل";
+"There's no data" = "لا توجد معلومات";
+"Your opinion is important for us please let us know if you having any problems with the service or any suggestion to improve the service, Also you can request a song by sending it name in the feedback and our time will make sure it will be available on our cable service" = "رأيك مهم بالنسبة لنا ، يرجى إعلامنا إذا كنت تواجه أي مشاكل مع الخدمة أو أي اقتراح لتحسين الخدمة ، كما يمكنك طلب أفلام أو مسلسلات عن طريق إرسال اسمها وسوف يتأكد فريقنا من أنها ستكون متاح";
+"Send" = "ارسل";
+"Rate" = "تقيم";
+"Request" = "طلب";
+"Complaint" = "شكوى";
+"Message" = "رسالة";
+"fill the feild" = "املئ الحقل";
+"fill the field correctly" = "املئ الحقل بشكل صحيح";
+"Sent succesfully" = "تم الارسال بنجاح";
+"Details" = "تفاصيل";
+"Related" = "المزيد";
+"Plot" = "الوصف";
+"Play" = "تشغيل";
+"Trailer" = "عرض";
+"Download" = "تنزيل";
+"More Details" = "المزيد من التفاصيل";
+"Seasons" = "المواسم";
+"Episodes" = "الحلقات";
+"already exits" = "الملف موجود";
+"downloading starting" = "بدأ التحميل";
+"there's no space left in the storage" = "لا توجد مساحة كافية لحفظ الملف";
+"Loading" = "تحميل";
+"Retry" = "أعادة المحاولة";
+"Movie Details" = "تفاصيل الفلم";
+"Series Details" = "تفاصيل المسلسل";
+"Account" = "حساب";

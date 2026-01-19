@@ -1,0 +1,61 @@
+//
+//  HistoryViewDelegate.swift
+//  DXCinema
+//
+//  Created by Yasir N.Ramaya on 8/24/20.
+//  Copyright © 2020 DXCinema. All rights reserved.
+//
+
+import Foundation
+import UIKit
+
+extension HistoryCollectionViewController {
+    
+    override func collectionView(_ collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int {
+        return presenter?.numberOfPoster ?? 0
+    }
+    
+    override func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
+        let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "HistoryPosterCollectionViewCell", for: indexPath) as! HistoryPosterCollectionViewCell
+        
+        presenter?.posterConfigure(cell: cell, indexPath: indexPath)
+        
+        return cell
+    }
+    
+    override func collectionView(_ collectionView: UICollectionView, didSelectItemAt indexPath: IndexPath) {
+        presenter?.posterCellDidClicked(indexPath: indexPath)
+    }
+    
+}
+
+
+extension HistoryCollectionViewController: UICollectionViewDelegateFlowLayout{
+    
+    func collectionView(_ collectionView: UICollectionView, layout collectionViewLayout: UICollectionViewLayout, sizeForItemAt indexPath: IndexPath) -> CGSize{
+        
+        var numberofItem: CGFloat = 2
+        
+        if (self.collectionView.bounds.width >= 100 && self.collectionView.bounds.width <= 500){
+            numberofItem = 2
+        }else if (self.collectionView.bounds.width >= 500 && self.collectionView.bounds.width <= 700){
+            numberofItem = 3
+        }else if (self.collectionView.bounds.width >= 700 && self.collectionView.bounds.width <= 1000){
+            numberofItem = 4
+        }else if (self.collectionView.bounds.width >= 1000 && self.collectionView.bounds.width <= 1500){
+            numberofItem = 5
+        }else{
+            numberofItem = 2
+        }
+        
+        let flowLayout = collectionViewLayout as! UICollectionViewFlowLayout
+        let collectionViewWidth = self.collectionView.bounds.width
+        let extraSpace = (numberofItem - 1) * flowLayout.minimumInteritemSpacing
+        let inset = flowLayout.sectionInset.right + flowLayout.sectionInset.left
+        let width = Int((collectionViewWidth - extraSpace - inset) / numberofItem)
+        let height = Int(Double(width) * 1.4)
+        return CGSize(width: width, height: height)
+        
+    }
+    
+}

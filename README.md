@@ -229,12 +229,6 @@ DXCinema/
 
 ---
 
-## 📸 Demo
-
-[![Watch the video](https://img.youtube.com/vi/mXIjgM3dPSc/0.jpg)](https://youtu.be/mXIjgM3dPSc)
-
----
-
 ## 📝 License
 
 This project is open source and available under the [MIT License](LICENSE).

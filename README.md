@@ -223,91 +223,21 @@ DXCinema/
 
 ---
 
-## 🔧 Technical Highlights
-
-### Code Quality
-- ✅ **Protocol-Oriented Programming**: Extensive protocol usage
-- ✅ **Dependency Injection**: Clean architecture principles
-- ✅ **Separation of Concerns**: Clear module boundaries
-- ✅ **Error Handling**: Comprehensive error management
-- ✅ **Memory Management**: Proper use of weak references
-- ✅ **Type Safety**: Strong typing throughout
-
 ### Performance Optimizations
 - **Image Caching**: Kingfisher for efficient image loading
 - **Lazy Loading**: Paginated content loading
-- **Cell Reuse**: Optimized collection/table view cells
-- **Background Processing**: Async operations for smooth UI
-
-### Best Practices
-- **MVVM/VIPER Hybrid**: Clean architecture patterns
-- **Reactive Updates**: Observer patterns for data changes
-- **Localization Ready**: Multi-language support structure
-- **Accessibility**: iOS accessibility features
 
 ---
 
-## 📸 Screenshots
+## 📸 Demo
 
-*Add screenshots of your app here*
-
----
-
-## 🚀 Future Enhancements
-
-- [ ] User authentication and profiles
-- [ ] Social features (sharing, reviews)
-- [ ] Advanced recommendations engine
-- [ ] Chromecast/AirPlay support
-- [ ] Watch party features
-- [ ] Enhanced analytics
-
----
-
-## 🧪 Testing & Demo Data
-
-The app includes comprehensive mock data for demonstration purposes:
-- All network requests are handled by `MockDataService`
-- No backend connection required
-- Fully functional demo with realistic data
-- Perfect for showcasing and portfolio purposes
-- Complete filter system with demo data for all categories
-
----
-
-## 📊 Project Statistics
-
-- **Total Scenes**: 15+ feature modules
-- **Architecture Pattern**: VIPER (View, Interactor, Presenter, Entity, Router)
-- **Dependencies**: 3 (Kingfisher, SnapKit, RealmSwift via SPM)
-- **Custom Components**: 3+ reusable UI components
-- **Localization**: 2 languages (English/Arabic)
-- **iOS Version**: 13.0+
-- **Swift Version**: 5.0+
+[![Watch the video](https://img.youtube.com/vi/mXIjgM3dPSc/0.jpg)](https://youtu.be/mXIjgM3dPSc)
 
 ---
 
 ## 📝 License
 
 This project is open source and available under the [MIT License](LICENSE).
-
----
-
-## 👤 Author
-
-**Yasir N. Ramaya**
-
-- GitHub: [@yasirromaya-oss](https://github.com/yasirromaya-oss)
-- Repository: [DXCinema](https://github.com/yasirromaya-oss/DXCinema)
-
----
-
-## 🙏 Acknowledgments
-
-- Built as a showcase project demonstrating iOS development skills
-- Uses demo data for demonstration purposes
-- Inspired by modern streaming platforms
-- Migrated from CocoaPods to Swift Package Manager for modern dependency management
 
 ---
 
